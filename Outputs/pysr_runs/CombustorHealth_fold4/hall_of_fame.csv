@@ -1,0 +1,12 @@
+Complexity,Loss,Equation
+1,0.00077131164,"0.9624876"
+3,0.0007712718,"FuelFlow_over_RPM + 0.96246594"
+4,0.00076871837,"sqrt(FuelFlow_over_RPM) + 0.95804405"
+5,0.0007444637,"(-0.03852218 / T4_over_T3) + 1.0063128"
+6,0.00072807446,"0.9798411 - abs(dT_turb / dP_comb)"
+7,0.00069635833,"0.97243506 - ((dT_turb / P4_Pa) * 6.803753)"
+8,0.0006831695,"0.9742012 - abs((dT_turb * -7.7450604) / P4_Pa)"
+9,0.0006184751,"log(T4_over_T3 + 1.5720598) + sqrt(P2_over_Pamb / dT_comb)"
+11,0.00058541703,"log(T4_over_T3 + 1.5804154) + sqrt((P2_over_Pamb - Mach) / dT_comb)"
+12,0.0005819055,"log(T4_over_T3 + 1.5842911) + sqrt((P2_over_Pamb - sqrt(Mach)) / dT_comb)"
+13,0.00053030567,"(sqrt(T4_over_T3) + ((P2_over_Pamb / (Mach - -1.6476729)) / sqrt(dT_comb))) * 0.95479476"

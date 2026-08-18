@@ -1,0 +1,6 @@
+Target: TurbineHealth
+Complexity: 13
+Loss: 0.00203005
+
+Equation:
+(((0.08387974 / Pamb_Pa) * P4_Pa) / (T2_over_Tamb + (FuelFlow_kg_s * Mach))) + 0.82963884

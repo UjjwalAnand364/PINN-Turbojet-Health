@@ -1,0 +1,6 @@
+Target: CombustorHealth
+Complexity: 12
+Loss: 0.00058625
+
+Equation:
+((P2_over_Pamb * -3.9935172) * ((dT_turb - sqrt(P4_Pa)) / P4_Pa)) + 0.9416813

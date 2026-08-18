@@ -1,0 +1,6 @@
+Target: CompressorHealth
+Complexity: 12
+Loss: 0.00243669
+
+Equation:
+sqrt((P3_Pa / (T2_over_Tamb * (T2_over_Tamb * (Pamb_Pa * T2_over_Tamb)))) - 0.1310744)

@@ -1,0 +1,13 @@
+Complexity,Loss,Equation
+1,0.0055314125,"0.89274687"
+3,0.005531343,"0.8927676 - FuelFlow_over_RPM"
+4,0.0051748515,"log(log(log(P4_Pa)))"
+5,0.0051618335,"log(log(P4_Pa)) / 2.7426128"
+6,0.0051124915,"log(log(log(P4_Pa * T4_over_T3)))"
+7,0.005093661,"log(log(P4_Pa * P4_over_P3)) / 2.699181"
+8,0.004899297,"log((P4_over_P3 * P4_Pa) / FuelFlow_over_RPM) / 24.79719"
+9,0.004662578,"log(P4_over_P3 * sqrt(P4_Pa / FuelFlow_over_RPM)) / 12.152967"
+10,0.0046406337,"log(log(P4_over_P3 * sqrt(P4_Pa / FuelFlow_over_RPM)) / 4.442095)"
+11,0.004455929,"log((P4_Pa / sqrt(FuelFlow_over_RPM * Pamb_Pa)) * P4_over_P3) / 12.613504"
+12,0.0043910956,"log(((P4_Pa / (Pamb_Pa * FuelFlow_over_RPM)) + Pamb_Pa) * P4_over_P3) / 13.156072"
+13,0.0043429285,"log(P4_over_P3 * (P4_Pa / (sqrt(FuelFlow_over_RPM * Pamb_Pa) + -0.16956857))) / 12.882391"
